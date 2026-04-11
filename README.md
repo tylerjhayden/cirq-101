@@ -319,34 +319,6 @@ Comprehensive tests verify quantum physics correctness for all utilities.
 
 ---
 
-## Project Statistics (double check before publishing)
-
-### Code Base
-- **9 Python Implementation Scripts**: Complete, production-ready quantum programs
-- **9 Jupyter Notebooks**: Interactive exploration and visualization
-- **4 Shared Utility Functions**: Reusable quantum operations and helpers
-- **Total Lines of Code**: 4,639 lines (excluding tests)
-
-### Test Suite
-- **251 Comprehensive Tests**: 100% passing
-- **Test Breakdown by Section**:
-  - Part 1 (SDK Fundamentals): 89 tests
-  - Part 2 (Applications): 59 tests
-  - Part 3 (Synthesis): 63 tests
-  - Shared Utilities: 40 tests
-- **Test Coverage**: 34% (appropriate for demonstration-heavy educational code)
-
-### Test Coverage Notes
-The 34% coverage reflects the project's educational nature. Implementation scripts contain extensive demonstration code, visualizations, and interactive examples meant for direct execution, not unit testing. The test suite focuses on:
-- Core algorithm correctness
-- Quantum physics validation
-- Utility function reliability
-- Edge cases and error handling
-
-High-level demonstration functions orchestrating visualizations and user interactions remain untested—they serve pedagogical, not library purposes.
-
----
-
 ## Quality Assurance
 
 ### Test-Driven Development Methodology
