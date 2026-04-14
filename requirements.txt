@@ -26,7 +26,7 @@ networkx==3.5
 sympy==1.14.0
 
 # Testing framework
-pytest==8.4.2
+pytest==9.0.3
 pytest-cov==7.0.0
 
 # Jupyter notebooks for interactive learning
